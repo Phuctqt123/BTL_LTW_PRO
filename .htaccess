@@ -1,0 +1,15 @@
+RewriteEngine On
+
+RewriteRule ^(?:app|config|database|\.env|\.git|composer\.json|console\.php|README\.md)(?:/|$) - [F,L]
+RewriteRule ^storage/(?!uploads/|videos/).* - [F,L]
+
+RewriteRule ^assets/(.*)$ public/assets/$1 [L]
+
+RewriteCond %{REQUEST_URI} !/public/
+RewriteRule ^(.*)$ public/app.php [L,QSA]
+
+php_value upload_max_filesize 512M
+php_value post_max_size 512M
+php_value max_execution_time 600
+php_value max_input_time 600
+LimitRequestBody 536870912

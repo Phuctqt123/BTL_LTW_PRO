@@ -1,0 +1,17 @@
+.env
+/storage/logs/*
+/storage/cache/*
+/storage/video_raw/*
+/storage/bin/*
+/storage/uploads/*
+/storage/videos/*
+/RAG/
+*.log
+__pycache__/
+
+!/storage/logs/.gitkeep
+!/storage/cache/.gitkeep
+!/storage/video_raw/.gitkeep
+!/storage/bin/.gitkeep
+!/storage/uploads/.gitkeep
+!/storage/videos/.gitkeep
