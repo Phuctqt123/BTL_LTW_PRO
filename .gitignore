@@ -1,5 +1,5 @@
 .env
-/storage/logs/*
+
 /storage/cache/*
 /storage/video_raw/*
 /storage/bin/*
